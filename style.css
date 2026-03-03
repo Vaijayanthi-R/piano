@@ -1,14 +1,26 @@
+
 body {
-    background: #222;
+    background: linear-gradient(to right, #141e30, #243b55);
     text-align: center;
     color: white;
-    font-family: Arial;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+h1 {
+    margin-top: 30px;
+    font-size: 40px;
+    letter-spacing: 3px;
 }
 .piano {
     position: relative;
     width: 900px;
-    margin: 50px auto;
-    height: 300px;
+    margin: 40px auto;
+    height: 320px;
+    background: #111;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
 }
 .white {
     width: 60px;
@@ -21,10 +33,17 @@ body {
     font-weight: bold;
     cursor: pointer;
     user-select: none;
-    color:black;
+    color: black;
+    border-radius: 8px;
+    transition: all 0.1s ease;
 }
+.white:hover {
+    background: #f2f2f2;
+}
+
 .white:active {
     background: #ddd;
+    transform: scale(0.97);
 }
 .black {
     width: 40px;
@@ -32,21 +51,50 @@ body {
     background: black;
     color: white;
     position: absolute;
-    top: 0;
+    top: 20px;
     margin-left: -20px;
     z-index: 2;
     line-height: 160px;
     cursor: pointer;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.8);
+    transition: all 0.1s ease;
 }
 .black:active {
     background: #444;
+    transform: scale(0.95);
 }
-.black:nth-of-type(13) { left: 50px; }
-.black:nth-of-type(14) { left: 110px; }
-.black:nth-of-type(15) { left: 170px; }
-.black:nth-of-type(16) { left: 290px; }
-.black:nth-of-type(17) { left: 350px; }
-.black:nth-of-type(18) { left: 470px; }
-.black:nth-of-type(19) { left: 530px; }
-.black:nth-of-type(20) { left: 590px; }
+.black:nth-of-type(13) { left: 70px; }
+.black:nth-of-type(14) { left: 130px; }
+.black:nth-of-type(15) { left: 190px; }
+.black:nth-of-type(16) { left: 310px; }
+.black:nth-of-type(17) { left: 370px; }
+.black:nth-of-type(18) { left: 490px; }
+.black:nth-of-type(19) { left: 550px; }
+.black:nth-of-type(20) { left: 610px; }
+.controls {
+    margin-top: 40px;
+}
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    background: #ff4c4c;
+    color: white;
+    transition: 0.2s;
+}
+button:hover {
+    background: #ff1c1c;
+}
+#playBtn { background: #4caf50; }
+#playBtn:hover { background: #2e7d32; }
+#downloadBtn { background: #2196f3; }
+#downloadBtn:hover { background: #0b79d0; }
+#accuracy {
+    font-size: 18px;
+    margin-top: 10px;
+}
 
